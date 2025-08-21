@@ -1,0 +1,18 @@
+
+:root{
+  --wcc-primary:#ff7a00; /* vivid orange */
+  --wcc-dark:#0b0b0e;
+}
+body{ background: radial-gradient(1200px 600px at 50% -200px, rgba(255,122,0,.15), transparent 60%), #0b0b0e; }
+.gradient-bar{ height:3px; background: linear-gradient(90deg, var(--wcc-primary), #ffc107, var(--wcc-primary)); }
+.card{ border:1px solid rgba(255,122,0,.25); background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.0)); }
+.card:hover{ transform: translateY(-2px); transition:.2s; box-shadow:0 10px 25px rgba(255,122,0,.15); }
+.btn-warning{ --bs-btn-bg: var(--wcc-primary); --bs-btn-border-color: var(--wcc-primary); --bs-btn-hover-bg:#ff8f26; }
+.badge-category{ background: rgba(255,122,0,.15); color:#ffb36a; border:1px solid rgba(255,122,0,.35); }
+.hero{
+  background: url('/testproject/assets/img/hero.jpg') center/cover no-repeat, linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.6));
+  border-radius: 1rem; overflow: hidden;
+}
+.hero .overlay{ background: linear-gradient(90deg, rgba(0,0,0,.65), rgba(0,0,0,.25)); }
+.input-dark{ background:#16161a; border:1px solid #2b2b31; color:#fff; }
+.table-dark tbody tr{ border-color:#23232a; }
